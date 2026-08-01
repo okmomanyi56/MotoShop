@@ -148,6 +148,14 @@ export function footer() {
           Forge Vault is your destination for premium automotive and motor parts. Fast shipping, authentic products, and
           expert support for all your vehicle needs.
         </p>
+        <ul class="mt-5 space-y-2 text-sm">
+          <li>
+            <a href="mailto:support@forgevault.shop" class="footer-link">support@forgevault.shop</a>
+          </li>
+          <li>
+            <a href="tel:+18003674382" class="footer-link">1-800-FORGEVAULT</a>
+          </li>
+        </ul>
       </div>
 
       ${footerColumn('Browse', [
@@ -174,10 +182,11 @@ export function footer() {
     <div class="mt-12 flex flex-col items-center gap-4 border-t border-moto-line pt-8">
       <p class="text-sm text-moto-outline">&copy; 2026 Forge Vault. All rights reserved.</p>
 
+      <!-- Replace the hrefs below with the real Telegram / Facebook / Instagram URLs. -->
       <ul class="flex items-center gap-6">
-        <li><a href="#" class="footer-link">Twitter</a></li>
-        <li><a href="#" class="footer-link">Facebook</a></li>
-        <li><a href="#" class="footer-link">Instagram</a></li>
+        <li><a href="https://t.me/forgevault" target="_blank" rel="noopener noreferrer" class="footer-link">Telegram</a></li>
+        <li><a href="https://facebook.com/forgevault" target="_blank" rel="noopener noreferrer" class="footer-link">Facebook</a></li>
+        <li><a href="https://instagram.com/forgevault" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a></li>
       </ul>
 
       <!-- Staff sign-in. Deliberately understated — it is for the shop's own
